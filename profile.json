@@ -1,0 +1,11 @@
+{
+  "editor.fontFamily": "'NSimSun', 'SimSun', Consolas, monospace",
+  "editor.fontSize": 16,
+  "editor.fontWeight": "normal",
+  "editor.lineHeight": 23,
+  "editor.fontLigatures": false,
+  "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": false,
+  "editor.renderWhitespace": "all"
+}

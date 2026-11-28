@@ -1,0 +1,42 @@
+{
+  "name": "classic-unity-csharp-dark",
+  "displayName": "经典暗色 · Unity C#",
+  "description": "受 Visual Studio 经典深色配色启发的 Unity C# 主题，支持语义高亮，并提供可选的新宋体与半宽空格设置。",
+  "version": "1.1.2",
+  "publisher": "Anliuyu",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "files": [
+    "extension.js",
+    "profile.json",
+    "install-font.ps1",
+    "assets/Code-Halfwidth-Space.ttf",
+    "themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "经典暗色 · Unity C#",
+        "uiTheme": "vs-dark",
+        "path": "./themes/classic-unity-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "classicUnityDark.apply",
+        "title": "经典暗色 · Unity C#：应用主题和 C# 字体"
+      }
+    ]
+  }
+}
